@@ -1,0 +1,8 @@
+{
+  "name": "last-fight-server",
+  "version": "1.8.0",
+  "description": "Last Fight multiplayer lobby server",
+  "main": "lf-server.js",
+  "scripts": { "start": "node lf-server.js" },
+  "dependencies": { "ws": "^8.18.0" }
+}
